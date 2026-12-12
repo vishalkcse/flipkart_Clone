@@ -1,0 +1,158 @@
+.fk-row-wrapper {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.fk-row-main {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.fk-row-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.fk-row-title-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.fk-row-title-group h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.fk-deal-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #7f7f7f;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.fk-row-carousel-container {
+  position: relative;
+}
+
+.fk-row-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 18px 12px;
+  gap: 8px;
+  scrollbar-width: none;
+}
+
+.fk-row-track::-webkit-scrollbar {
+  display: none;
+}
+
+.fk-row-item {
+  min-width: 196px;
+  max-width: 196px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.fk-row-item:hover .fk-row-item-title {
+  color: #2874f0;
+}
+
+.fk-row-item-img {
+  width: 145px;
+  height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.fk-row-item-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.fk-row-item:hover .fk-row-item-img img {
+  transform: scale(1.04);
+}
+
+.fk-row-item-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #212121;
+  margin-bottom: 5px;
+}
+
+.fk-row-item-discount {
+  font-size: 14px;
+  color: #388e3c;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.fk-row-item-sub {
+  font-size: 12px;
+  color: #757575;
+}
+
+.fk-row-scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 76px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  z-index: 2;
+}
+
+.fk-row-scroll-btn.left {
+  left: 0;
+  border-radius: 0 3px 3px 0;
+}
+
+.fk-row-scroll-btn.right {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.fk-side-banner {
+  width: 230px;
+  flex-shrink: 0;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fk-side-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 960px) {
+  .fk-side-banner {
+    display: none;
+  }
+}

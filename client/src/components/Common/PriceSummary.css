@@ -1,0 +1,50 @@
+.fk-price-card {
+  border-radius: 2px;
+  overflow: hidden;
+  position: sticky;
+  top: 72px;
+}
+
+.fk-price-card-header {
+  padding: 14px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #878787;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.fk-price-card-body {
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fk-price-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: #212121;
+}
+
+.fk-green {
+  color: #388e3c;
+  font-weight: 500;
+}
+
+.fk-price-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-top: 1px dashed #e0e0e0;
+  border-bottom: 1px dashed #e0e0e0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.fk-price-savings {
+  color: #388e3c;
+  font-size: 14px;
+  font-weight: 500;
+}

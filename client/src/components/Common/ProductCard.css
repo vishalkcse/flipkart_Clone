@@ -1,0 +1,106 @@
+.fk-product-card {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 2px;
+  padding: 16px;
+  transition: box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.fk-product-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.fk-wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  z-index: 2;
+  padding: 4px;
+}
+
+.fk-product-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.fk-product-img-wrap {
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.fk-product-img-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.fk-product-brand {
+  font-size: 12px;
+  color: #878787;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.fk-product-title {
+  font-size: 14px;
+  color: #212121;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  min-height: 38px;
+}
+
+.fk-product-card:hover .fk-product-title {
+  color: #2874f0;
+}
+
+.fk-product-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.fk-review-count {
+  font-size: 12px;
+  color: #878787;
+}
+
+.fk-assured-mini {
+  height: 16px;
+  width: auto;
+}
+
+.fk-product-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.fk-price-cost {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.fk-price-mrp {
+  font-size: 13px;
+  color: #878787;
+  text-decoration: line-through;
+}
+
+.fk-price-discount {
+  font-size: 12px;
+  font-weight: 600;
+  color: #388e3c;
+}

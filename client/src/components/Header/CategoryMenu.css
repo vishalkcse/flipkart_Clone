@@ -1,0 +1,73 @@
+.fk-menu-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+.fk-menu-list {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fk-menu-item {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.fk-menu-trigger {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #212121;
+  white-space: nowrap;
+}
+
+.fk-menu-trigger:hover {
+  color: #2874f0;
+}
+
+.fk-submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  min-width: 190px;
+  background-color: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  z-index: 900;
+  padding: 6px 0;
+}
+
+.fk-menu-item:hover .fk-submenu {
+  display: block;
+}
+
+.fk-submenu-link {
+  display: block;
+  padding: 8px 16px;
+  font-size: 13px;
+  color: #212121;
+}
+
+.fk-submenu-link:hover {
+  background-color: #f5f7fa;
+  color: #2874f0;
+}
+
+@media (max-width: 768px) {
+  .fk-menu-header {
+    display: none;
+  }
+}

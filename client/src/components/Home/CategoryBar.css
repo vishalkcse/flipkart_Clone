@@ -1,0 +1,40 @@
+.fk-cat-bar-wrap {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.fk-cat-bar {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.fk-cat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 92px;
+  text-align: center;
+  gap: 6px;
+}
+
+.fk-cat-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.fk-cat-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #212121;
+}
+
+.fk-cat-item:hover .fk-cat-label {
+  color: #2874f0;
+}

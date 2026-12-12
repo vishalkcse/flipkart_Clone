@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f1f3f6;
+  color: #212121;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+.fk-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.fk-card {
+  background: #ffffff;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background-color: #388e3c;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 3px;
+  line-height: 1.3;
+}
+
+.fk-btn-primary {
+  background-color: #2874f0;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  font-weight: 500;
+  padding: 10px 20px;
+  font-size: 14px;
+  transition: background-color 0.15s ease;
+}
+
+.fk-btn-primary:hover {
+  background-color: #1c5ed6;
+}
+
+.fk-btn-cart {
+  background-color: #ff9f00;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  font-weight: 600;
+  padding: 14px 20px;
+  font-size: 15px;
+  text-transform: uppercase;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+.fk-btn-buy {
+  background-color: #fb641b;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  font-weight: 600;
+  padding: 14px 20px;
+  font-size: 15px;
+  text-transform: uppercase;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+}

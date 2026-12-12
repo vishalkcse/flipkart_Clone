@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build
+client/dist/
+
+# Environment & local runtime files
+.env
+server/.env
+server/data/runtime-store.json
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

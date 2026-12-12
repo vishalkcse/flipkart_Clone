@@ -1,0 +1,130 @@
+.fk-auth-modal {
+  display: flex;
+  width: 680px;
+  max-width: 92vw;
+  min-height: 490px;
+  position: relative;
+}
+
+.fk-auth-left {
+  width: 40%;
+  background-color: #2874f0;
+  color: #ffffff;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fk-auth-left h2 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.fk-auth-left p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #dbdbdb;
+}
+
+.fk-auth-illustration {
+  width: 100%;
+  max-width: 210px;
+  align-self: center;
+}
+
+.fk-auth-right {
+  width: 60%;
+  padding: 36px 32px 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.fk-auth-close {
+  position: absolute !important;
+  top: 8px;
+  right: 8px;
+}
+
+.fk-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.fk-auth-row {
+  display: flex;
+  gap: 12px;
+}
+
+.fk-auth-error {
+  color: #ff6161;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.fk-auth-terms {
+  font-size: 12px;
+  color: #878787;
+  line-height: 1.4;
+}
+
+.fk-auth-submit {
+  background-color: #fb641b;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  height: 46px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.fk-demo-accounts {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+.fk-demo-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.fk-demo-buttons button {
+  flex: 1;
+  background: #f5f7fa;
+  border: 1px solid #d4dce8;
+  color: #2874f0;
+  padding: 6px 8px;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.fk-auth-switch {
+  margin-top: auto;
+  background: transparent;
+  border: none;
+  color: #2874f0;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 0;
+}
+
+@media (max-width: 640px) {
+  .fk-auth-left {
+    display: none;
+  }
+
+  .fk-auth-right {
+    width: 100%;
+  }
+}

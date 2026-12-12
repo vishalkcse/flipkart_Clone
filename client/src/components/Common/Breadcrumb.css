@@ -1,0 +1,18 @@
+.fk-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 12px;
+  color: #878787;
+  padding: 10px 0;
+}
+
+.fk-breadcrumb-link:hover {
+  color: #2874f0;
+}
+
+.fk-breadcrumb-current {
+  color: #878787;
+  text-transform: capitalize;
+}

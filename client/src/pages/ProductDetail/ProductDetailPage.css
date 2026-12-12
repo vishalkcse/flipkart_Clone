@@ -1,0 +1,402 @@
+.fk-detail-page {
+  background-color: #f1f3f6;
+  padding: 0 12px 24px;
+}
+
+.fk-detail-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.fk-detail-loading {
+  max-width: 1280px;
+  margin: 24px auto;
+  padding: 48px;
+  text-align: center;
+  color: #666;
+}
+
+.fk-detail-main {
+  display: flex;
+  padding: 20px;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.fk-detail-left {
+  width: 410px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 72px;
+}
+
+.fk-detail-img-box {
+  position: relative;
+  border: 1px solid #f0f0f0;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.fk-detail-img-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.fk-detail-wishlist {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #f0f0f0;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.fk-detail-cta-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.fk-cta-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.fk-detail-right {
+  flex: 1;
+  min-width: 0;
+}
+
+.fk-detail-brand {
+  font-size: 13px;
+  color: #878787;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.fk-detail-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #212121;
+  line-height: 1.4;
+}
+
+.fk-detail-rating-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.fk-detail-reviews {
+  font-size: 14px;
+  color: #878787;
+  font-weight: 500;
+}
+
+.fk-detail-assured {
+  height: 20px;
+}
+
+.fk-detail-price-bar {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.fk-detail-cost {
+  font-size: 28px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.fk-detail-mrp {
+  font-size: 16px;
+  color: #878787;
+  text-decoration: line-through;
+}
+
+.fk-detail-discount {
+  font-size: 16px;
+  font-weight: 600;
+  color: #388e3c;
+}
+
+.fk-size-selector {
+  margin-top: 18px;
+}
+
+.fk-section-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.fk-size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fk-size-chip {
+  min-width: 52px;
+  padding: 8px 14px;
+  border: 1px solid #d4d4d4;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 2px;
+}
+
+.fk-size-chip.active {
+  border-color: #2874f0;
+  color: #2874f0;
+  background: #f0f6ff;
+}
+
+.fk-offers-section {
+  margin-top: 20px;
+}
+
+.fk-offers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fk-offers-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  color: #212121;
+}
+
+.fk-info-table {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fk-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.fk-info-key {
+  width: 110px;
+  flex-shrink: 0;
+  color: #878787;
+  font-weight: 500;
+}
+
+.fk-info-val {
+  color: #212121;
+  line-height: 1.5;
+}
+
+.fk-seller-note {
+  font-size: 12px;
+  color: #666;
+  margin-top: 3px;
+}
+
+.fk-highlights-list {
+  list-style: disc;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #212121;
+}
+
+.fk-supercoin-banner {
+  margin-top: 20px;
+}
+
+.fk-supercoin-banner img {
+  max-width: 390px;
+  width: 100%;
+}
+
+.fk-detail-tabs {
+  margin-top: 26px;
+  border: 1px solid #f0f0f0;
+  border-radius: 2px;
+}
+
+.fk-tab-buttons {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.fk-tab-buttons button {
+  padding: 12px 18px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  border-bottom: 2px solid transparent;
+}
+
+.fk-tab-buttons button.active {
+  color: #2874f0;
+  border-bottom-color: #2874f0;
+  background: #ffffff;
+}
+
+.fk-tab-panel {
+  padding: 18px;
+}
+
+.fk-desc-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #212121;
+}
+
+.fk-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.fk-specs-table th,
+.fk-specs-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+.fk-specs-table th {
+  width: 35%;
+  color: #878787;
+  font-weight: 500;
+}
+
+.fk-review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.fk-review-form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.fk-review-form select,
+.fk-review-form input,
+.fk-review-form textarea {
+  border: 1px solid #d4d4d4;
+  border-radius: 2px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.fk-review-form select {
+  margin-left: 8px;
+}
+
+.fk-review-form input {
+  flex: 1;
+}
+
+.fk-review-error {
+  color: #d32f2f;
+  font-size: 13px;
+}
+
+.fk-review-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fk-review-card {
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 12px;
+}
+
+.fk-review-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.fk-review-meta {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #878787;
+}
+
+.fk-no-reviews {
+  font-size: 14px;
+  color: #878787;
+}
+
+.fk-related-section {
+  margin-top: 16px;
+  padding: 20px;
+}
+
+.fk-related-section h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.fk-related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 960px) {
+  .fk-detail-main {
+    flex-direction: column;
+  }
+
+  .fk-detail-left {
+    width: 100%;
+    position: static;
+  }
+
+  .fk-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .fk-related-grid {
+    grid-template-columns: 1fr;
+  }
+}

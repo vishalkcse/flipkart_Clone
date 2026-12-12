@@ -1,0 +1,180 @@
+.fk-order-detail-page {
+  padding: 8px 12px 32px;
+  min-height: 75vh;
+}
+
+.fk-order-detail-container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.fk-order-detail-loading {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.fk-delivery-card {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.fk-delivery-col h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.fk-delivery-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.fk-delivery-text {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.5;
+  max-width: 440px;
+  margin-bottom: 8px;
+}
+
+.fk-delivery-phone {
+  font-size: 13px;
+}
+
+.fk-delivery-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.fk-invoice-btn {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid #d4d4d4;
+  background: #ffffff;
+  color: #2874f0;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 2px;
+}
+
+.fk-track-item-card {
+  padding: 24px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.fk-track-item-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.fk-track-item-left img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.fk-track-item-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.fk-track-item-sub {
+  font-size: 13px;
+  color: #878787;
+  margin-bottom: 6px;
+}
+
+.fk-track-item-price {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.fk-order-tracker {
+  display: flex;
+  align-items: flex-start;
+  min-width: 420px;
+}
+
+.fk-track-step {
+  position: relative;
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.fk-track-step:not(.last)::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 100%;
+  height: 3px;
+  background: #e0e0e0;
+  z-index: 1;
+}
+
+.fk-track-step.completed:not(.last)::after {
+  background: #26a541;
+}
+
+.fk-track-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 8px;
+}
+
+.fk-track-step.completed .fk-track-dot {
+  background: #26a541;
+}
+
+.fk-track-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fk-track-type {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #212121;
+}
+
+.fk-track-date {
+  font-size: 11px;
+  color: #878787;
+}
+
+@media (max-width: 720px) {
+  .fk-order-tracker {
+    min-width: 100%;
+    overflow-x: auto;
+  }
+}
