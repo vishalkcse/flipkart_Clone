@@ -2,6 +2,9 @@
 
 Developed by **Vishal Kumar** ([GitHub](https://github.com/vishalkcse))
 
+- **Live Frontend (Vercel)**: https://flipkart-clone-mu-two.vercel.app/
+- **Live Backend API (Render)**: https://flipkart-clone-api-ha35.onrender.com/api/health
+
 A full-stack e-commerce web application modeled after Flipkart, built with **React**, **Redux + Redux Thunk**, **Material UI**, **Node.js**, **Express**, and **MongoDB** (with automatic local JSON store fallback when no MongoDB URI is configured).
 
 ## Features
